@@ -20,7 +20,7 @@ app.get('/', (req, res) => {
     <body style="font-family: system-ui, sans-serif; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; background: #0d1117; color: #c9d1d9;">
       <div style="text-align: center; max-width: 420px; padding: 32px; border: 1px solid #30363d; border-radius: 12px; background: #161b22;">
         <h2 style="margin-top: 0; color: #ffffff;">Ekskul Pemrograman Web</h2>
-        <p style="color: #8b949e; line-height: 1.5;">Satu pintu masuk ke ruang kerja VS Code kamu. Progres tersimpan otomatis di GitHub.</p>
+        <p style="color: #8b949e; line-height: 1.5;">Klik link berikut untuk memulai project. Project kamu otomatis tersimpan di repositori GitHub milik kamu</p>
         <a href="/login" style="display: inline-block; margin-top: 16px; padding: 12px 24px; background: #238636; color: #ffffff; text-decoration: none; border-radius: 6px; font-weight: 600;">
           Masuk dengan GitHub
         </a>
